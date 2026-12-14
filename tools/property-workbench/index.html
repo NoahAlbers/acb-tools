@@ -1,0 +1,482 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Rental property tools | ACB</title><style>*{box-sizing:border-box}body{background:#f4f5f9;color:#1a1a2e;margin:0;font:16px/1.55 Outfit,Segoe UI,Arial,sans-serif}header{background:#192555;color:#fff;padding:23px 5%;border-bottom:5px solid #3d5af1}header div,main,footer{max-width:1080px;margin:auto}header div,.flex{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header strong{font-size:21px;letter-spacing:-.4px}header span,.label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px}header span{color:#d5dbfc}.label{color:#2d45c6}main{padding:38px 18px}h1,h2,h3{line-height:1.14;letter-spacing:-.03em;margin:0 0 15px}h1{font-size:clamp(30px,4vw,46px);max-width:890px}h2{font-size:26px}h3{font-size:20px}.sub{font-size:19px;max-width:840px;color:#4a4a68}section,.card{padding:clamp(16px,3vw,28px);border:1px solid #e2e4ec;border-radius:16px;background:white;margin:20px 0;box-shadow:0 4px 14px #12235705}p{margin:9px 0 14px}a{color:#2842c1;text-underline-offset:3px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.cards .card{margin:0;padding:18px}.big{font-size:clamp(25px,3vw,36px);letter-spacing:-1px;display:block;color:#1a1a2e}.note,small,footer{font-size:14px;color:#525975}.call{background:#eef1fe;border-left:4px solid #3d5af1;padding:16px;margin:16px 0;border-radius:4px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}td,th{padding:11px 10px;border-bottom:1px solid #e2e4ec;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left;white-space:normal;min-width:160px}th{color:#4a4a68;background:#f4f5f9}.up{color:#11754b}.down{color:#b22540}.bar{background:#e7ebfc;border-radius:6px;margin:5px 0 18px}.bar i{display:block;background:#3d5af1;border-radius:6px;height:16px}li{margin-bottom:8px}input,button,select{font:inherit;border-radius:8px;border:1px solid #abb3cc;padding:10px 12px;max-width:100%;background:#fff;color:inherit}button{background:#324dd8;color:white;font-weight:600;border-color:#324dd8;cursor:pointer}button:hover{background:#263ca9}input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #bd8c1c;outline-offset:2px}summary{font-weight:650;cursor:pointer}footer{padding:0 18px 36px}[hidden]{display:none!important}@media print{body{background:white;font-size:11pt}header{background:white;color:#192555;padding:6px}header span{color:#192555}section{break-inside:avoid;box-shadow:none}main{padding:12px 0}button,nav,.noprint{display:none!important}.bar i{print-color-adjust:exact}}nav{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}nav button,.ghost{font-size:14px;color:#2d45c6;background:white;border:1px solid #d5dbfc}nav button b{font-weight:500;margin-right:5px}nav button[aria-pressed=true],nav button:hover,.ghost:hover{background:#334bd8;color:white}#title{margin-top:12px}.layout{display:grid;grid-template-columns:1.3fr 1fr;align-items:start;gap:24px;margin-top:23px}aside{padding:22px;border-radius:15px;background:#eef1fe;border:1px solid #d5dbfc;overflow-wrap:anywhere}.line,.check,.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #dfe3ed;padding:11px 0;font-size:15px;font-weight:500}.check{justify-content:flex-start;cursor:pointer}.check:has(:disabled){opacity:.55}.check input{width:20px;height:20px;flex-shrink:0;accent-color:#3d5af1}.entry{display:flex;align-items:center;gap:5px;color:#4a4a68}.entry input{width:142px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}button:disabled{opacity:.5;cursor:default}.metric b{text-align:right}.metric span{font-size:14px;color:#4a4a68}#formula{font-size:14px;color:#4a4a68;border-top:1px solid #cbd1ee;padding-top:12px}#numbers{margin:10px 0 18px}#numbers .big{color:#2d45c6;line-height:1.2;margin:12px 0}.metric{align-items:start}#numbers p{font-size:15px;margin-top:18px}@media(max-width:760px){.layout{grid-template-columns:1fr}nav button{flex-grow:1;text-align:left}.entry input{width:116px;font-size:16px}}@media(max-width:400px){.line{align-items:start;flex-direction:column}}@media print{.actions,nav,.call{display:none}#panel{padding:6px;border:0}aside{padding:12px}.line,.metric,.check{padding:5px 0}body{font-size:12px}.layout{grid-template-columns:1fr 1fr}}#twist{display:none}#signal{margin:10px 0 12px;display:table;border-radius:14px;font-size:12px;padding:3px 10px;font-weight:700}.good{color:#106044;background:#cef1df}.needed{color:#784b12;background:#ffebc0}#actions3{border-top:1px solid #d5dbfc;padding-top:18px}#hint{font-size:14px;color:#2d45c6}#baseline h3{margin-top:20px}.bench{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:12px;padding:10px;align-items:center;border-bottom:1px solid #e2e4ec;font-size:15px;font-variant-numeric:tabular-nums}.bench:nth-of-type(2){font-weight:700;background:#eef1fe}.bench span{overflow-wrap:anywhere}.bench span:not(:first-child){text-align:right}.bench span:last-child{color:#2d45c6}aside{position:sticky;top:12px}.line:focus-within,.check:focus-within{background:#f5f7ff}.entry input{padding:11px 8px;width:168px}#numbers .big{font-size:clamp(24px,3.1vw,34px)}@media screen and (max-width:760px){footer{padding-bottom:90px}#twist{display:flex;gap:10px;max-width:100%;position:fixed;bottom:0;left:0;width:100%;justify-content:space-between;border-radius:0;background:#192555;padding:14px;font-size:14px}aside{position:static}.entry input{width:120px}.bench{font-size:13px}.actions button{flex-grow:1;padding:10px}nav button{width:46%;font-size:13px;padding:8px}}</style><style>body{font-family:"Segoe UI",system-ui,sans-serif;color:#182941;background:#f5f6f8}
+header{padding:22px 18px 0;background:transparent;color:inherit;border:0}
+header .barTop{display:flex;align-items:center;justify-content:space-between;max-width:1044px;gap:18px}
+header #brand{flex-wrap:nowrap;margin:0;gap:10px;justify-content:flex-start}
+header #brand span{max-width:147px;letter-spacing:-.3px;line-height:1.2;text-transform:none;font-size:15px;color:#13203c;font-weight:650}
+header img{height:35px;width:35px;object-fit:contain}
+header label{font-size:14px;color:#495d76;font-weight:500}header select{margin-left:10px;color:#1b2c49;min-height:46px;font-weight:600;font-size:15px;padding:9px 14px;border-color:#d0d8e6}
+main{padding-top:26px}section#panel{margin:0 auto;padding:clamp(24px,4vw,44px);border:1px solid #dfe3eb;box-shadow:0 6px 22px #1c2a4709;border-radius:18px}
+#title{font-size:clamp(28px,3vw,38px);font-weight:650;letter-spacing:-1.1px;margin:10px 0}
+#intro{max-width:730px;color:#4d6077;font-size:16px}
+.label,#resultLabel{font-size:14px;letter-spacing:0;color:#284cbd;text-transform:none;font-weight:600}
+#role{color:#52637c}.layout{gap:clamp(20px,4vw,60px);grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);margin-top:27px}
+aside{border:1px solid #e1e7f2;border-radius:12px;background:#f1f5fb;padding:25px}
+.metric,.line{border-color:#dfe5ec}.entry input{font-size:16px;width:150px}
+#numbers .big{font-size:clamp(28px,3vw,38px);font-weight:600;letter-spacing:-1.15px;color:#182d4c}
+#numbers p,.metric span,#formula{color:#445a75}
+#numbers .metric b{font-weight:600}#formula{padding:9px 0}
+button{font-weight:600;border-radius:8px;padding:10px 14px;line-height:1.5;font-size:14px;color:white;background:#254ace;border:1px solid #254ace}
+button:hover{background:#193baa}.actions .ghost,#reset,#pin{color:#1f437d;background:white;border:1px solid #cbd6e6}
+.actions .ghost:hover,#reset:hover,#pin:hover{border-color:#264ac9;color:#264ac9}
+#actions3{border-color:#dfe5ec;gap:10px}.actions{gap:8px;margin-top:16px}
+#hint:empty{display:none}
+#form input[aria-invalid=true]{border:1px solid #b54928}
+#numbers.hasError{color:#8c3719}
+#intro,.note{max-width:820px}footer,.note{font-size:13px;color:#5b6b82;line-height:1.65}
+.note{margin:20px 0 2px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6a8ef5}
+#scenario{font-size:13px;color:#536783}
+#actions3 button:disabled,#redo:disabled{display:none}
+#twist{background:#162e55}
+@media(max-width:760px){header .barTop{gap:12px}header #brand span{font-size:13px;max-width:115px}header label{font-size:0}
+header select{max-width:43vw;font-size:14px;margin:0;padding:8px}header img{width:30px;height:30px}
+main{padding:17px 10px}#panel{padding:19px 16px!important}#panel .flex{gap:6px}#role{font-size:13px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:10px}.entry input{width:114px;min-width:0}
+.line,.metric{font-size:14px;gap:6px}.line{align-items:center;flex-direction:row}aside{position:static;padding:18px}
+button{font-size:14px!important;padding:10px 11px}.note{margin:15px}.actions{gap:7px}
+#baseline .bench{padding:8px 3px;gap:6px;font-size:14px}}
+@media(max-width:360px){header #brand span{max-width:78px;font-size:11px}#panel .flex{display:block}.entry input{width:99px}}
+@media print{header label,#picker,#twist{display:none!important}header{padding:5px 0}main,section#panel{box-shadow:none;padding:0;border:none}aside{position:static;padding:14px}.layout{gap:20px}.line{padding:4px 0}#title{font-size:21px}}
+</style><style>
+:root{--ui-ease:cubic-bezier(.22,.7,.25,1);--ring:#3152cd;--muted:#5b6a80}
+input[data-money],.big,.metric b,.revRow strong,.revFine strong,#summaryPhone,.quickFigure b{font-variant-numeric:tabular-nums lining-nums}
+input[data-money]{font-feature-settings:"tnum";caret-color:#264cd0}
+button,select,.line,.check,summary,.revRow,.entry input,#stepBody input,#stepBody .pt-card,#stepBody .chip,#stepBody select,#stepBody textarea{
+ transition:color .14s,background-color .14s,border-color .14s,box-shadow .15s,transform .14s var(--ui-ease)}
+button{touch-action:manipulation}
+button:active:not(:disabled),#screenWizard .wiz-nav button:active,#stepBody .chip:active,#stepBody .pt-card:active{transform:translateY(1px) scale(.987)}
+#stepBody .pt-card:after{transition:background-color .15s,box-shadow .16s,border-color .14s}
+#stepBody .pt-card svg{transition:color .16s,transform .2s var(--ui-ease)}
+#stepBody .pt-card.on svg{transform:translateY(-1px)}
+.entry input:focus,#stepBody .field input:focus,#stepBody .field select:focus,#stepBody .field textarea:focus{
+ border-color:#3458ce!important;box-shadow:0 0 0 3px #2c51d421!important;outline:0!important}
+input[data-money][aria-invalid="true"],#stepBody input[aria-invalid="true"],.entry input[aria-invalid="true"]{border-color:#af4220!important;box-shadow:0 0 0 2px #da6b2718!important}
+.fieldError,#stepBody .fieldError{display:block;color:#983413;font:500 13px/1.48 "Segoe UI",sans-serif;margin:7px 0 3px}
+#stepBody .in-wrap:focus-within .pre,#stepBody .in-wrap:focus-within .suf{color:#264cc8}
+#stepBody .in-wrap.has-suf input{padding-right:34px!important}
+#stepBody .in-wrap .suf,#stepBody .in-wrap .pre{pointer-events:none}
+#stepBody .chip:focus-visible,#stepBody .pt-card:focus-visible{outline-offset:4px!important}
+#guideFoot button{padding:10px 8px}
+#screenReview .revRow{border-radius:6px}
+#stepBody .quickFigure{padding:14px 17px;font-size:14px;background:#f0f4fa;border:1px solid #e3e9f3;border-radius:10px;margin:17px 0 0}
+.quickFigure .qLine{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.quickFigure b{font-size:19px;letter-spacing:-.35px;color:#182e60}
+.quickFigure small{display:block;font-size:13px;line-height:1.45;color:#52627b;margin:4px 0 0}
+#track .now{position:relative;overflow:hidden}
+#track .now:before{content:"";position:absolute;height:100%;width:50%;background:#3153cb;border-radius:6px}
+#dlg4[open]::backdrop{animation:veil .15s both}
+@keyframes veil{from{background:transparent}to{background:#0c193c65}}
+@keyframes settle{0%{opacity:.3;transform:translateY(3px)}100%{opacity:1;transform:none}}
+@media(hover:hover) and (pointer:fine){
+ #stepBody .pt-card:hover:not(.on){border-color:#8fa6ed;box-shadow:0 2px 7px #243d8412;transform:translateY(-1px)}
+ #stepBody .pt-card:hover svg{transform:translateY(-2px);color:#3154c7}
+ .revRow:hover,.check:hover,.line:hover{background-color:#f7f9fd}
+ .btn-primary:hover,#wizNext:hover,.primary:hover,#save:not(:disabled):hover{box-shadow:0 3px 8px #2347ab24}
+}
+details[open]>#formula,details[open]>#wStateFacts,.fieldError:not([hidden]){animation:settle .18s var(--ui-ease)}
+#panel .entry{position:relative;display:flex;flex-shrink:0;justify-content:flex-end}
+#panel .entry input{line-height:1.35;padding:10px 11px;width:176px;min-height:45px;border:1px solid #cad4e0;background:#fff;font-weight:500}
+#panel .entry .unit{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:#657287;pointer-events:none;font-size:15px}
+#panel .entry:focus-within .unit{color:#2449c7}
+#panel .entry input[data-money]{padding-left:28px}
+#panel .entry.per input{padding-right:32px}
+#panel .entry.per .unit{left:auto;right:11px}
+#panel .line,#panel .check{padding:11px 4px;margin:0 -4px}
+#panel .line:focus-within,#panel .check:focus-within{background:#f7f9ff}
+#panel .check:has(input:checked):not(:has(input:disabled)){color:#183c89}
+#panel .check input{width:21px;height:21px;accent-color:#254ace}
+#panel .fieldError{margin:5px 0 1px}
+#panel #signal{letter-spacing:0;font-weight:600;display:inline-flex;align-items:center;gap:6px;border-radius:6px;margin:9px 0 2px;padding:4px 8px}
+#signal:before{content:"";display:block;width:6px;height:6px;border-radius:50%;background:currentColor}
+#signal.good{background:#e2f4eb;color:#126244}
+#signal.needed{background:#fff1d8;color:#764709}
+#numbers{overflow-wrap:anywhere}
+#numbers .big{display:block;letter-spacing:-.04em;font-weight:650;line-height:1.2;overflow-wrap:anywhere}
+#panel .metric{column-gap:16px}
+#panel .metric b{font-size:15px}
+#panel #math summary{font-weight:600;font-size:14px;color:#345184;line-height:1.6}
+#panel .resultActions{gap:8px;align-items:center}
+#panel .resultActions button{flex:1 1 auto;padding:10px 11px;min-height:44px}
+#hint:not(:empty){animation:settle .18s var(--ui-ease);background:#f0f5fc;border-radius:8px;padding:10px 14px;color:#1a3e74}
+#panel #clipNote:not(:empty){margin:12px 0 0;font-size:14px;color:#175c47}
+#panel #copyTotal{display:flex;gap:6px;justify-content:center;align-items:center;min-width:90px}
+#panel #copyTotal:disabled{display:none}
+#panel .bench.isChanged span:last-child{font-weight:600}
+#panel .bench.isChanged span:last-child:before{content:"";display:inline-block;margin-right:5px;width:5px;height:5px;border-radius:50%;background:#3858c6;vertical-align:middle}
+#summaryPhone{font-weight:600}
+#liveCalc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px){#panel .entry input{width:144px;font-size:16px}#panel .entry input[data-money]{width:clamp(135px,41vw,188px)}
+#panel #form .line,#panel #form .check{font-size:15px}#panel button,.quiet{min-height:42px}
+#panel #form .line:has(input.wideMoney){display:grid;grid-template-columns:1fr;gap:8px}
+#panel .line:has(input.wideMoney) .entry input{width:100%!important}
+#panel .line input{scroll-margin-block:120px}#twist{padding-bottom:calc(13px + env(safe-area-inset-bottom));line-height:1.42}
+#twist span{min-width:72px;text-align:left}#summaryPhone{overflow-wrap:anywhere;text-align:right}}
+@media(max-width:360px){#panel #form .line{display:grid;grid-template-columns:1fr;gap:6px}#panel .entry input{width:100%!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after,#dlg4[open]::backdrop{animation:none!important;transition:none!important;scroll-behavior:auto!important}button:active,#stepBody .pt-card:hover,#stepBody .pt-card.on svg,#stepBody .pt-card:hover svg,#stepBody .pt-card:active,#stepBody .chip:active,#screenWizard .wiz-nav button:active{transform:none!important}}
+@media print{.fieldError[hidden],#clipNote,#hint,#liveCalc{display:none!important}#panel .entry input{min-height:0;padding-block:2px}#panel .line{padding-block:4px}#math>#formula{display:block}}
+
+</style><script>
+/* Shared ACB field and motion helpers. Keep display formatting out of saved inputs. */
+window.acbUI=(()=>{
+ const motion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+ const animate=(el,frames,duration=175)=>{
+  if(!el||!el.animate||motion?.matches)return;
+  el._acbMotion?.cancel();
+  el._acbMotion=el.animate(frames,{duration,easing:'cubic-bezier(.2,.7,.3,1)'});
+ };
+ const enter=(el,back=false)=>animate(el,[{opacity:.45,transform:'translateY('+(back?-4:5)+'px)'},{opacity:1,transform:'translateY(0)'}],190);
+ const confirm=el=>animate(el,[{boxShadow:'0 0 0 3px #2952d533'},{boxShadow:'0 0 0 0 #2952d500'}],340);
+ const showValue=el=>animate(el,[{color:'#254ace',transform:'translateY(2px)'},{color:getComputedStyle(el).color,transform:'none'}],230);
+ const clean=s=>s.replace(/,/g,'').trim().replace(/^\$\s*/,'');
+ const raw=e=>{
+  if(e.dataset.money!=='yes')return e.value;
+  if(error(e))return e.value;
+  return clean(e.value).replace(/^\./,'0.').replace(/\.$/,'')
+ };
+ function grouped(s){
+  const parts=s.split('.');
+  if(parts[0].length>10)return s;
+  parts[0]=parts[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');
+  return parts.join('.');
+ }
+ const valid=n=>/^\d{1,10}(?:\.\d{0,2})?$/.test(n);
+ const display=(s,done)=>{
+  let n=clean(s);
+  if(n.startsWith('.'))n='0'+n;
+  if(!valid(n))return s;
+  if(done){
+   n=n.replace(/^0+(?=\d)/,'').replace(/\.$/,'');
+   if(/\.\d$/.test(n))n+='0';
+  }
+  return grouped(n)
+ };
+ const msg=(el,message)=>{
+  let e=document.getElementById(el.id+'-err');
+  if(!e&&message){
+   e=document.createElement('small');e.id=el.id+'-err';e.className='fieldError';e.setAttribute('role','status');
+   const group=el.closest('.line')||el.closest('.in-wrap')||el;
+   group.after(e);
+  }
+  if(e){e.textContent=message;e.hidden=!message}
+  if(message){el.setAttribute('aria-invalid','true');el.setAttribute('aria-describedby',e.id)}
+  else {el.removeAttribute('aria-invalid');el.removeAttribute('aria-describedby')}
+ };
+ function error(el){
+  const v=el.value.trim();
+  if(!v)return '';
+  if(!/^(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.\d{0,2})?$/.test(v))return 'Use a positive amount or zero, with up to two decimals.';
+  if(!valid(clean(v))||Number(clean(v))>Number(el.dataset.maxUsd))return 'This amount exceeds the supported range.';
+  return '';
+ }
+ function attach(el,lease=false){
+  if(el.dataset.money)return;
+  el.dataset.money='yes';el.dataset.maxUsd=lease?'999999999.99':'9999999999.99';
+  el.setAttribute('type','text');el.setAttribute('autocomplete','off');el.inputMode='decimal';
+  el.setAttribute('spellcheck','false');
+  el.value=display(el.value,true);
+  const notify=()=>el.dispatchEvent(new Event('input',{bubbles:true}));
+  let composing=false,original=el.value,lastValue=el.value;
+  function rewrite(done=false){
+   const start=el.selectionStart??el.value.length,end=el.selectionEnd??start,from=el.value;
+   const out=display(from,done);
+   const offset=i=>{
+    const head=from.slice(0,i);let n=head.replace(/[^\d.]/g,'').length;
+    if(/^\./.test(clean(from))&&n)n++;
+    let j=0;for(;j<out.length&&n>0;j++)if(/[\d.]/.test(out[j]))n--;
+    if(head.endsWith(',')&&out[j]===',')j++;
+    return j;
+   };
+   if(out!==from){
+    el.value=out;
+    if(!done)el.setSelectionRange(offset(start),offset(end));
+   }
+   lastValue=el.value;
+   const problem=error(el);
+   if(lease||problem||el.dataset.fault)msg(el,problem);
+   el.dataset.fault=problem?'yes':'';
+  }
+  el.addEventListener('focus',()=>{original=el.value});
+  el.addEventListener('compositionstart',()=>{composing=true});
+  el.addEventListener('compositionend',()=>{composing=false;notify()});
+  el.addEventListener('input',ev=>{
+   if(composing||ev.isComposing){ev.stopImmediatePropagation();return}
+   if(ev.inputType==='insertFromDrop'&&el.value.includes(',')&&!/^\$?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{0,2})?$/.test(el.value)){
+    el.value=lastValue;msg(el,'Use US commas and a decimal point. The previous amount was kept.');ev.stopImmediatePropagation();return;
+   }
+   rewrite(false);
+  },true);
+  el.addEventListener('blur',()=>{let was=el.value;rewrite(true);if(was!==el.value)notify()});
+  el.addEventListener('keydown',ev=>{
+   if(ev.key==='Escape'&&el.value!==original){ev.preventDefault();ev.stopPropagation();el.value=original;notify();el.select()}
+  });
+  el.addEventListener('paste',ev=>{
+   if(!ev.clipboardData)return;
+   ev.preventDefault();
+   let value=ev.clipboardData.getData('text/plain').trim().replace(/^USD\s*/i,'').replace(/^\$\s*/,'');
+   const s=el.selectionStart??0, e=el.selectionEnd??s;
+   const next=clean(el.value.slice(0,s))+clean(value)+clean(el.value.slice(e));
+   if(!/^(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{0,2})?|\.\d{1,2})$/.test(value)||!valid(next.replace(/^\./,'0.'))||Number(next)>Number(el.dataset.maxUsd)){
+    msg(el,'Check the pasted amount. Try 1,234.56. The field is unchanged.');el.dataset.fault='yes';return
+   }
+   el.setRangeText(clean(value),s,e,'end');notify()
+  });
+  el.addEventListener('beforeinput',ev=>{
+   if(ev.isComposing||!ev.cancelable)return;
+   const s=el.selectionStart, e=el.selectionEnd;
+   if(ev.inputType==='insertText'&&ev.data===','){ev.preventDefault();msg(el,'Commas are added automatically. Use a period for cents.');el.dataset.fault='yes';return}
+   if(s!==e)return;
+   let a=s,b=s;
+   if(ev.inputType==='deleteContentBackward'&&el.value[s-1]===','&&s>=2)a=s-2;
+   if(ev.inputType==='deleteContentForward'&&el.value[s]===',')b=s+2;
+   if(a!==b){ev.preventDefault();el.setRangeText('',a,b,'end');notify()}
+  });
+ }
+ return {attach,raw,enter,confirm,showValue,animate,error,msg,reduced:()=>!!motion?.matches};
+})();
+
+</script><style>
+.embed body{background:#fff}.embed header,.embed footer,.embed #twist,.embed .call,.embed #title,.embed #intro,.embed #role{display:none!important}
+.embed main{max-width:none;padding:6px 4px;margin:auto}.embed #panel{box-shadow:none;padding:clamp(17px,3.5vw,34px);margin:0}
+.embed .layout{margin-top:6px}.embed aside{position:static}.embed .note{margin:14px 9px 4px}.embed #panel .flex{justify-content:flex-start}
+.embed #title{display:none}.embed #panel #scenario{display:block;font-size:14px;color:#52607c}
+.embed #form .line{line-height:1.4}.embed #form input{scroll-margin-block:70px}
+@media(max-width:570px){.embed #panel{padding:15px 12px!important}.embed main{padding:4px 1px}}
+@media print{.embed #panel #title{display:block!important;font-size:20px}.embed #panel .layout{display:grid;grid-template-columns:1fr 1fr}.embed .note{margin:8px 0}}
+</style></head><body><script>
+const acbFrame=window.parent!==window && new URLSearchParams(location.search).get("embed")==="1";
+if(acbFrame)document.documentElement.classList.add("embed");
+</script><header><div class="barTop"><div id="brand"><img alt="" src="data:image/webp;base64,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AgAHAAAA2gAAAAGgAwABAAAAAQAAAAAAAAAtMDQ6MDAAAFhNUCApDwAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNC40LjAtRXhpdjIiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1sbnM6R0lNUD0iaHR0cDovL3d3dy5naW1wLm9yZy94bXAvIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iIHhtbG5zOnRpZmY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vdGlmZi8xLjAvIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOkRvY3VtZW50SUQ9ImdpbXA6ZG9jaWQ6Z2ltcDpmODM1NTIwZi1hNDM2LTQxNjYtYTNmNS00MmI3ZTdlNWFmYmMiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NjZmNjAxMmUtYzEyOS00YWE4LTkxNDItZGVmMDE5YWY1NmVkIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6ZjkwNzE3N2YtNjg3YS00NDUxLThmNTYtZTExYmRhZDQxY2ZmIiBHSU1QOkFQST0iMy4wIiBHSU1QOlBsYXRmb3JtPSJXaW5kb3dzIiBHSU1QOlRpbWVTdGFtcD0iMTc3MzQxNTgxODEwOTgyMSIgR0lNUDpWZXJzaW9uPSIzLjAuOCIgZGM6Rm9ybWF0PSJpbWFnZS93ZWJwIiB0aWZmOk9yaWVudGF0aW9uPSIxIiB4bXA6Q3JlYXRvclRvb2w9IkdJTVAiIHhtcDpNZXRhZGF0YURhdGU9IjIwMjYtMDMtMTNUMTE6MzA6MTctMDQ6MDAiIHhtcDpNb2RpZnlEYXRlPSIyMDI2LTAzLTEzVDExOjMwOjE3LTA0OjAwIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0OmNoYW5nZWQ9Ii8iIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6NDU1NzMyNTgtZWMzNS00MzY5LWFkZmQtYjUwNDJhMDU0YTM0IiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJHaW1wIDIuMTAgKFdpbmRvd3MpIiBzdEV2dDp3aGVuPSIyMDI0LTA0LTEyVDExOjUxOjQxIi8+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJzYXZlZCIgc3RFdnQ6Y2hhbmdlZD0iLyIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDo3M2ZhY2I3Yi0yMmQ4LTRlNWYtYWRmYS0xYmEwZmMyZGY2MmIiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkdpbXAgMi4xMCAoV2luZG93cykiIHN0RXZ0OndoZW49IjIwMjUtMDMtMjBUMTM6MTY6MzgiLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDpjaGFuZ2VkPSIvIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjE2OWNlYzA4LTgxYmMtNDM4Ny05ZTQ1LTU5NTUyNmM2Mjk2YyIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iR0lNUCAzLjAuOCAoV2luZG93cykiIHN0RXZ0OndoZW49IjIwMjYtMDMtMTJUMDg6NTc6MzMtMDQ6MDAiLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDpjaGFuZ2VkPSIvIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjJjMmI2ODBiLWY4NDktNGI0My04YWZiLTkxMGQ2MWRkZDgyZCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iR0lNUCAzLjAuOCAoV2luZG93cykiIHN0RXZ0OndoZW49IjIwMjYtMDMtMTNUMTE6MzA6MTgtMDQ6MDAiLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDw/eHBhY2tldCBlbmQ9InciPz4A"><span>Advanced Collection Bureau</span></div><label>Property tools<select id="picker" aria-label="Choose a property tool"></select></label></div></header><main><section id="panel"><div class="flex"><div class="label" id="role"></div><small><span id="scenario">Example amounts</span></small></div>
+<h1 id="title"></h1><p id="intro"></p><div class="layout"><div><div id="form"></div><div class="actions"><button id="reset">Load example</button><button id="clear" class="ghost">Clear</button><button id="redo" class="ghost">Undo</button></div></div>
+<aside><div class="label" id="resultLabel"></div><span id="signal"></span><div id="numbers" tabindex="-1"></div><div id="liveCalc" role="status" aria-atomic="true"></div><details id="math"><summary>How it’s calculated</summary><div id="formula"></div></details><div class="actions resultActions"><button id="save">Download worksheet</button><button class="ghost" id="copyTotal"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="6" width="10" height="12" rx="2"/><path d="M4 14H3V2h10v1"/></svg><span id="copyLabel">Copy result</span></button><button class="ghost" id="print">Print</button></div><p id="clipNote" role="status"></p></aside></div><div id="actions3" class="actions"><button id="pin"></button><button id="unpin" class="ghost">End comparison</button><button id="keep" class="ghost">Save on this device</button><button id="recover" class="ghost">Restore saved</button><button id="forget" class="ghost">Remove saved</button></div><p id="hint" role="status"></p><div id="baseline"></div></section><button id="twist"><span>See result</span><strong id="summaryPhone"></strong></button>
+<p class="note">Enter amounts and checklist answers only. Bookmark this page to return to the tool. Inputs stay in the tab unless you choose to save a scenario on this device. Saving replaces the previous copy for that tool. Saved worksheets stay on your device. No uploads, account identifiers or tracking. These examples cannot decide whether a charge is enforceable or a debt is eligible for collection.</p>
+<div class="call flex"><div><strong>ACB pricing · Contingency only</strong><br>Pay a collection fee only when ACB recovers money.</div><a href="https://www.advancedcb.com/get-started" target="_blank" rel="noopener noreferrer">Review pricing and get started →</a></div>
+<script>
+const $=id=>document.getElementById(id);
+const usd=v=>v.toLocaleString('en-US',{style:'currency',currency:'USD'}),pct=v=>v.toFixed(2)+'%',pp=v=>(v>0?'+':'')+v.toFixed(2)+' pp';
+const money=n=>Math.round(n*100)/100;
+const amt=(label,v)=>[label,v,'$'],rate=(label,v)=>[label,v,'%'],count=(label,v)=>[label,v,'#'],flag=(label,v=false)=>[label,v,'?'];
+function output(big,lines,note){return {big,lines,note}}
+const checklist=[
+flag('Signed lease and amendments on file',true),flag('Ledger runs through the final balance date',true),flag('All credits and payments reconciled',true),
+flag('Move-out statement matches the ledger'),flag('Invoices and photos support charges, or none apply',true),flag('Open disputes, holds and special restrictions reviewed'),flag('Authority and terms for placement confirmed')];
+const tools=[
+{slug:'move-out',tab:'Move-out balance',role:'Property managers',title:'Move-out balance reconciliation calculator',label:'Balance after credits',intro:'Start with gross charges. Enter the deposit amount actually credited and use the statement total for an independent check.',fields:[
+amt('Unpaid rent before credits',1250),amt('Supported damages',275),amt('Other documented charges',50),amt('Payments since billing',125),amt('Deposit applied',700),amt('Other credits',0),amt('Statement balance to compare',850)],
+formula:'Gross charges less all credits. The gap equals the statement balance minus the calculated balance.',calc([a,b,c,d,e,f,g]){
+let gross=money(a+b+c),credits=money(d+e+f),net=money(gross-credits),gap=money(g-net);
+return output(net<0?usd(-net)+' credit':usd(net),[['Charges',usd(gross)],['Credits',usd(credits)],['Statement gap',usd(gap)]],net<0?'Review the credit before placement.':gap===0?'The amounts reconcile. Keep the supporting records.':'The statement is '+usd(Math.abs(gap))+(gap>0?' above':' below')+' the calculated amount. Trace the difference before submitting.')}},
+{slug:'renewal',tab:'Renew or relet',role:'Property managers',title:'Renewal offer vs. a new tenant',label:'12-month rent after vacancy and costs',intro:'Compare a renewal offer with leasing the same unit at market rent. Change the vacant days to see how quickly a higher asking rent can lose its advantage.',
+fields:[amt('Current monthly rent',1500),amt('Proposed renewal rent',1575),amt('New monthly asking rent',1700),count('Days vacant between leases',21),amt('Turn and leasing costs',1200),amt('One-time renewal incentive',0)],
+formula:'Renewal = 12 months of renewal rent less incentive. Reletting = 12 months of asking rent × occupied share of 365 days, less turn costs. Assumes full payment and excludes common expenses.',calc([r,a,b,d,f,g]){
+if(!r||!a||!b||d>365)throw Error('Use positive rents and 0–365 vacant days.');
+let renew=money(a*12-g),relet=money(b*12*(365-d)/365-f),gap=money(renew-relet),days=365*(1-(renew+f)/(b*12));
+return output(gap===0?'Same proceeds':(gap>0?'Renewal':'Reletting')+' +'+usd(Math.abs(gap)),[['Renewal increase',pct(100*(a-r)/r)],['Renewal',usd(renew)],['Reletting',usd(relet)],['Vacancy break-even',days<0?'Renewal leads at day 0':days>365?'Beyond a year':days.toFixed(1)+' days'],['Break-even renewal rent',usd((relet+g)/12)]],'This compares two rent scenarios. Verify local rules, timing and permitted amounts before making an offer.')}} ,
+{slug:'bad-debt',tab:'Bad debt rate',role:'Regional managers',title:'Bad debt percentage calculator',label:'Net write-offs / rent billed',intro:'Use one reporting period and the same properties throughout. Compare your management metric with an internal target.',fields:[amt('Rent billed for the period',1200000),amt('Rent balances written off',41500),amt('Recoveries credited in the period',7500),rate('Internal target',2.5)],
+formula:'Net write-offs = write-offs minus recognized recoveries. Divide by gross rent billed. Confirm your accounting team uses the same definition.',calc([r,w,c,t]){
+if(!r)throw Error('Enter positive billed rent.');let n=money(w-c),x=100*n/r;return output(pct(x),[['Net write-offs',usd(n)],['Gross write-off rate',pct(100*w/r)],['Versus target',pp(x-t)],['Dollars versus target',usd(n-r*t/100)]],n<0?'Recoveries exceed current write-offs. Check the periods and prior-year recoveries.':'A positive difference means net write-offs exceed the target.')}} ,
+{slug:'benchmark',tab:'Delinquency',role:'Executives',title:'Portfolio delinquency benchmark',label:'Past-due share of billings',intro:'Compare current rent with the same billing window in a prior period or peer portfolio. Use the same aging cutoff and exclude old balances from both.',
+fields:[amt('Current billings',1450000),amt('Current past due from those billings',87000),amt('Comparison billings',1250000),amt('Comparison past due from those billings',85000)],
+formula:'Ratio of total past-due rent to total billed rent. The comparison is your own input. ACB placement records cannot establish an industry delinquency rate.',calc([a,b,c,d]){
+if(!a||!c)throw Error('Enter both positive billing totals.');if(b>a||d>c)throw Error('Past due cannot exceed billings for this same-period measure.');
+let x=100*b/a,y=100*d/c;return output(pct(x),[['Comparison',pct(y)],['Difference',pp(x-y)],['At the comparison rate',usd(a*d/c)],['Dollar gap',usd(b-a*d/c)]],'A lower percentage means a smaller share of rent remains unpaid at this cutoff.')}} ,
+{slug:'fees',tab:'Contingency fees',role:'Agency buyers',title:'Collection agency fee comparison calculator',label:'Higher modeled client proceeds',intro:'Enter two hypothetical contingency proposals for the same balances and recovery horizon. These sample figures are neither ACB rates nor promised results.',
+fields:[amt('Balance placed',100000),rate('A · gross recovery assumption',12),rate('A · contingency on collections',30),rate('B · gross recovery assumption',10),rate('B · contingency on collections',22)],
+formula:'Fees apply only to money collected. Proceeds = gross collections less contingency. Compare contracts using the same period, placements and definition of gross collections.',calc([a,b,c,d,e]){
+if(!a)throw Error('Enter a positive placed balance.');let ga=money(a*b/100),gb=money(a*d/100),fa=money(ga*c/100),fb=money(gb*e/100),u=money(ga-fa),v=money(gb-fb),tie=money(u-v)===0,req=e===100?Infinity:100*u/(a*(1-e/100));
+return output(tie?'Equal proceeds':(u>v?'A':'B')+' by '+usd(Math.abs(money(u-v))),[['A · Gross / fee',usd(ga)+' / '+usd(fa)],['A · Proceeds',usd(u)],['B · Gross / fee',usd(gb)+' / '+usd(fb)],['B · Proceeds',usd(v)],['B recovery to match A',u===0?'0.00%':req>100.000001?'Out of range':pct(req)]],'With zero collections, the contingency fee is zero.')}} ,
+
+{slug:'documents',tab:'Documentation',role:'Leasing teams',title:'Unpaid rent recovery documentation builder',label:'Handoff worksheet',intro:'Create a printable index of records and a list of items to obtain. Keep the actual documents in the approved secure system. Select the types of charges first.',
+fields:[flag('Include damage charges',true),flag('Include a court order or agreement'),flag('Lease and amendments ready',true),flag('Final rent ledger ready',true),flag('Move-out and deposit accounting ready',true),flag('Dated inspection and photos ready'),flag('Itemized repair invoices ready',true),flag('Order and post-order payments ready'),flag('Payment and dispute history ready'),flag('Final balance independently checked')],
+formula:'Download a working index of the selected documents. This tool creates no demand letter, filing or legal notice.',calc(v){
+let docs=[[2,'Lease and amendments'],[3,'Final rent ledger'],[4,'Move-out and deposit accounting'],...(v[0]?[[5,'Inspection and photos'],[6,'Repair invoices']]:[]),...(v[1]?[[7,'Order and later payments']]:[]),[8,'Payment and dispute history'],[9,'Final balance check']];
+let ready=docs.filter(x=>v[x[0]]).length;return output(ready+' of '+docs.length+' ready',docs.map(([i,l])=>[v[i]?'Ready':'Obtain',l]),ready===docs.length?'Route the indexed packet through the secure intake process.':'Complete the items marked Obtain. Keep access limited to authorized staff.')}} ,
+{slug:'turnover',tab:'Turnover impact',role:'Property owners',title:'Tenant turnover financial impact simulator',label:'Annual impact at current pace',intro:'Compare today’s vacancy period with a faster or slower turn. Keep uncollected balances separate from make-ready costs to avoid counting the same loss twice.',
+fields:[count('Annual move-outs',32),amt('Monthly rent per unit',1650),count('Current vacant days per turn',21),count('Scenario vacant days per turn',15),amt('Make-ready and leasing costs per turn',950),amt('Separate outstanding balance per turn',700),rate('Share returned to owner after fees',15)],
+formula:'Daily rent = monthly rent × 12 ÷ 365. Each turn includes vacancy, direct costs and the unreturned balance. Uses fixed rent and volume for both scenarios.',calc([n,r,d,e,m,b,t]){
+if(d>365||e>365)throw Error('Use 0–365 days per turn for this annual model.');let day=r*12/365,base=m+b*(1-t/100),curr=base+d*day,alt=base+e*day;
+return output(usd(n*curr),[['Per turn',usd(curr)],['Annual vacancy cost',usd(n*d*day)],['Annual unrecovered balance',usd(n*b*(1-t/100))],['Scenario annual cost',usd(n*alt)],['Annual savings',usd(n*(d-e)*day)]],'A negative savings figure means the scenario costs more. Vacancy loss assumes the unit would otherwise earn full rent.')}} ];
+let state=tools.map(t=>t.fields.map(f=>f[1])),ix=0,report='';
+
+const ui=window.acbUI;
+let valueTimer,announceTimer,savedTimer,copyTimer,lastBig='',lastTool=-1;
+function draw(){
+ const t=tools[ix];$('role').textContent=t.role;document.title=t.title+' | ACB';$('title').textContent=t.title;$('intro').textContent=t.intro;$('formula').textContent=t.formula;$('resultLabel').textContent=t.label;
+ if(!$('picker').options.length)$('picker').innerHTML=tools.map(x=>'<option value="'+x.slug+'">'+x.tab+'</option>').join('');
+ $('picker').value=t.slug;
+ $('form').innerHTML=t.fields.map(([label,value,unit],i)=>{
+  if(unit==='?')return '<label class="check"><input type="checkbox" id="f'+i+'"><span>'+label+'</span></label>';
+  const suffix=unit==='%'?' per cent':unit==='$'?' in dollars':'';
+  return '<label class="line"><span>'+label+'</span><span class="entry '+(unit==='%'?'per':'')+'">'+(unit==='#'?'':'<span class="unit" aria-hidden="true">'+unit+'</span>')+'<input id="f'+i+'" aria-label="'+label+suffix+'" type="text" inputmode="'+(unit==='#'?'numeric':'decimal')+'" autocomplete="off" enterkeyhint="'+(i<t.fields.length-1?'next':'done')+'"></span></label>';
+ }).join('');
+ t.fields.forEach(([l,v,u],i)=>{
+  const e=$('f'+i);
+  if(u==='?')e.checked=state[ix][i];else e.value=state[ix][i];
+  if(u==='$')ui.attach(e);
+  function size(){if(u==='$')e.classList.toggle('wideMoney',e.value.length>10)}
+  size();
+  e.addEventListener('input',()=>{
+   state[ix][i]=u==='?'?e.checked:ui.raw(e);
+   size();
+   if(u==='?')ui.confirm(e);
+   update();
+  });
+  if(u!=='?'){
+   e.addEventListener('blur',()=>{e.dataset.touched='true';ui.msg(e,fieldError(state[ix][i],u))});
+   e.addEventListener('keydown',event=>{
+    if(event.key!=='Enter'||event.isComposing)return;
+    event.preventDefault();
+    if(fieldError(state[ix][i],u)){ui.msg(e,fieldError(state[ix][i],u));ui.confirm(e);return}
+    let following=$('f'+(i+1));
+    if(following){following.focus();following.select()}
+    else {e.blur();$('numbers').focus({preventScroll:true});$('numbers').scrollIntoView({block:'nearest',behavior:ui.reduced()?'auto':'smooth'})}
+   });
+  }
+ });
+ if(lastTool!==ix){
+  ui.enter($('title'));ui.enter($('form'));ui.enter($('numbers'));
+  lastBig='';lastTool=ix;
+ }
+ update();
+}
+function fieldError(v,u){
+ if(u==='?')return '';
+ if(!String(v).trim())return 'Enter a value. Use zero if there is none.';
+ if(u==='$'&&!/^\d{1,10}(\.\d{1,2})?$/.test(String(v)))return 'Enter a dollar amount from 0 to 9,999,999,999.99.';
+ if(u==='#'&&!/^\d{1,10}$/.test(String(v)))return 'Enter a whole number from 0 to 100,000.';
+ if(u==='%'&&!/^\d{1,10}(\.\d{1,2})?$/.test(String(v)))return 'Use a percentage from 0 to 100, with up to two decimals.';
+ try{validate(v,u);return ''}catch(e){return e.message}
+}
+function showChanges(){
+ clearTimeout(valueTimer);clearTimeout(announceTimer);clearTimeout(copyTimer);
+ const target=$('numbers').querySelector('.big'),text=target?.textContent||'';
+ if(text&&lastBig&&text!==lastBig)valueTimer=setTimeout(()=>ui.showValue(target),155);
+ if(!text)lastBig='';
+ if(text)lastBig=text;
+ announceTimer=setTimeout(()=>{$('liveCalc').textContent=report?tools[ix].label+' '+text:$('numbers').textContent},370);
+}
+let clipVersion=0;
+function resetCopy(){
+ clipVersion++;clearTimeout(copyTimer);$('clipNote').textContent='';$('copyTotal').disabled=!report;
+ $('copyLabel').textContent='Copy result';
+}
+$('copyTotal').onclick=async()=>{
+ const key=++clipVersion;
+ const amount=$('numbers').querySelector('.big');
+ if(!amount||!report)return;
+ let copied=false;
+ try{await navigator.clipboard.writeText(amount.textContent);copied=true}catch{}
+ if(key!==clipVersion)return;
+ if(!copied){
+   const range=document.createRange();range.selectNodeContents(amount);
+   const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+   try{copied=document.execCommand('copy')}catch{}
+   if(copied)selection.removeAllRanges();
+ }
+ if(copied){$('copyLabel').textContent='Copied';ui.confirm($('copyTotal'));$('clipNote').textContent='Result copied.'}
+ else $('clipNote').textContent='Result selected. Use your device’s Copy command.';
+ if(copied)copyTimer=setTimeout(resetCopy,1900);
+};
+
+
+function validate(v,u){
+if(u==='?')return v;
+if(!/^\d{1,10}(\.\d{1,2})?$/.test(String(v)))throw Error('Enter each nonnegative amount with no more than two decimal places. Use zero if appropriate.');
+let n=Number(v);if(u==='%'&&n>100)throw Error('Percentages must be between 0 and 100.');if(u==='#'&&(!Number.isInteger(n)||n>100000))throw Error('Enter a whole count up to 100,000.');return n
+}
+function update(){
+let t=tools[ix],v=state[ix];
+if(ix===5)for(let j of [5,6,7])$('f'+j).disabled=!v[j===7?1:0];
+try{
+const problem=t.fields.findIndex(([l,y,u],i)=>fieldError(v[i],u));
+ if(ix!==5&&v.every(x=>x===''))throw Error('Enter your figures to see the result.');
+ if(problem!==-1)throw Error(t.fields[problem][0]+' — '+fieldError(v[problem],t.fields[problem][2]));
+ let r=t.calc(v.map((x,i)=>validate(x,t.fields[i][2])));$('numbers').innerHTML='<div class="big">'+r.big+'</div>'+r.lines.map(([l,n])=>'<div class="metric"><span>'+l+'</span><b>'+n+'</b></div>').join('')+'<p>'+r.note+'</p>';
+let inputs=t.fields.flatMap(([l,y,u],i)=>$('f'+i).disabled?[]:[l+'  '+(u==='?'?(v[i]?'Yes':'No'):u==='$'?usd(Number(v[i])):String(v[i])+(u==='%'?'%':''))]);
+report=['Advanced Collection Bureau',t.title,state[ix].every((x,i)=>String(x)===String(t.fields[i][1]))?'Illustrative example':'Working scenario',t.intro,'',...inputs,'',t.label+'  '+r.big,...r.lines.map(x=>x.join('  ')),r.note,'',t.formula,'ACB pricing is contingency only.'].join('\r\n');$('save').disabled=false;
+}catch(e){$('numbers').textContent=e.message;report='';$('save').disabled=true}
+syncExtras();resetCopy();showChanges();
+}
+function loadTab(){clearTimeout(savedTimer);$('keep').textContent='Save on this device';let key=location.hash.slice(1);ix=Math.max(0,tools.findIndex(t=>t.slug===key));draw()}
+$('picker').onchange=function(){location.hash=this.value; $('math').open=false;window.scrollTo({top:0})};
+$('reset').onclick=()=>{state[ix]=tools[ix].fields.map(f=>f[1]);draw()};
+$('clear').onclick=()=>{state[ix]=tools[ix].fields.map(f=>f[2]==='?'?false:'');draw()};
+$('print').onclick=()=>window.print();
+$('save').onclick=()=>{if(!report)return;let a=document.createElement('a');let url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));a.href=url;a.download='ACB-'+tools[ix].slug+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+
+
+const keyStore='acb-workbench-2026-v1';
+let pinned=Array(tools.length).fill(null),previous=Array(tools.length).fill(null);
+function compute(i,v){return tools[i].calc(v.map((x,j)=>validate(x,tools[i].fields[j][2])))}
+function displayField(x,u){return u==='?'?(x?'Yes':'No'):u==='$'?usd(Number(x)):u==='%'?pct(Number(x)):String(x)}
+function allSaved(){try{return JSON.parse(localStorage.getItem(keyStore)||'{}')||{}}catch{return {}}}
+function keep(v){let a=allSaved();if(v)a[tools[ix].slug]=v;else delete a[tools[ix].slug];try{localStorage.setItem(keyStore,JSON.stringify(a));return true}catch{return false}}
+function compare(){
+ let base=pinned[ix],node=$('baseline');node.replaceChildren();
+ if(!report||!base)return;
+ const a=compute(ix,base),b=compute(ix,state[ix]);
+ const heading=document.createElement('h3');heading.textContent='Compare with your starting point';node.append(heading);
+ const row=(left,v,t)=>{let r=document.createElement('div');r.className='bench'+(left&&v!==t?' isChanged':'');for(let s of [left,v,t]){let c=document.createElement('span');c.textContent=s;r.append(c)}node.append(r)};
+ row('','Starting point','Now');row('Result',a.big,b.big);
+ tools[ix].fields.forEach(([l,,u],j)=>{let v=displayField(base[j],u),w=displayField(state[ix][j],u);if(v!==w)row(l,v,w)});
+ if(ix!==5)b.lines.forEach(([name,v],j)=>{if(a.lines[j][1]!==v)row(name,a.lines[j][1],v)});
+}
+function syncExtras(){
+ const match=state[ix].every((x,i)=>String(x)===String(tools[ix].fields[i][1]));
+ $('scenario').textContent=(match?'Example':'Working')+(ix===5?' checklist':' figures  ·  USD');
+ $('numbers').classList.toggle('hasError',!report);
+ tools[ix].fields.forEach(([_,v,u],i)=>{if(u==='?')return;
+ let el=$('f'+i),why=fieldError(state[ix][i],u);
+ if(why&&state[ix][i]===''&&!el.dataset.touched){ui.msg(el,'');return}
+ ui.msg(el,why)
+ });
+ 
+ $('keep').disabled=$('pin').disabled=$('print').disabled=!report;$('redo').disabled=!previous[ix];$('recover').disabled=$('forget').disabled=!allSaved()[tools[ix].slug];$('unpin').hidden=!pinned[ix];$('pin').textContent=pinned[ix]?'Replace starting point':'Compare scenarios';
+ $('signal').textContent=report?'Ready to save':'Check inputs';$('signal').className=report?'good':'needed';
+ let n=$('summaryPhone');n.textContent=report?compute(ix,state[ix]).big:'Complete all fields';
+ $('hint').textContent='';compare();
+}
+function safeSet(v){
+ if(!Array.isArray(v)||v.length!==tools[ix].fields.length||v.some((x,j)=>tools[ix].fields[j][2]==='?'?typeof x!=='boolean':!['string','number'].includes(typeof x)))return false;
+ try{compute(ix,v)}catch{return false}return true
+}
+function replaceState(v){previous[ix]=[...state[ix]];state[ix]=[...v];draw()}
+$('pin').onclick=()=>{if(!report)return;pinned[ix]=[...state[ix]];syncExtras();$('hint').textContent='Starting point fixed. Edit the figures to compare below.'};
+$('unpin').onclick=()=>{pinned[ix]=null;syncExtras()};
+$('keep').onclick=()=>{if(!report)return;let ok=keep([...state[ix]]);syncExtras();$('hint').textContent=ok?'One scenario saved for this tool on this device.':'Local storage unavailable. Download the worksheet instead.'};
+$('forget').onclick=()=>{let ok=keep(null);syncExtras();$('hint').textContent=ok?'Device copy removed.':'Storage blocked.'};
+$('recover').onclick=()=>{let v=allSaved()[tools[ix].slug];if(safeSet(v))replaceState(v);else $('hint').textContent='This saved scenario is incomplete. Save a new one.'};
+$('redo').onclick=()=>{if(previous[ix])replaceState(previous[ix])};
+$('twist').onclick=()=>{$('numbers').scrollIntoView({block:'center',behavior:ui.reduced()?'auto':'smooth'})};
+$('clear').onclick=()=>{replaceState(tools[ix].fields.map(f=>f[2]==='?'?false:''));$('f0').focus()};
+$('reset').onclick=()=>replaceState(tools[ix].fields.map(f=>f[1]));
+
+['keep','recover','forget','redo','clear','reset','pin','unpin','save'].forEach(id=>$(id).addEventListener('click',()=>{
+ if(id==='pin')ui.enter($('baseline'));
+ if(['recover','clear','redo','reset'].includes(id))ui.enter($('form'));
+ if(id==='keep'&&!$('recover').disabled){$('keep').textContent='Saved';clearTimeout(savedTimer);savedTimer=setTimeout(()=>$('keep').textContent='Save on this device',1450)}
+ if(id==='recover'&&report)$('hint').textContent='Restored your saved figures. Use Undo to return.';
+ if(id==='clear'&&ix!==5){$('f0').focus({preventScroll:true});$('hint').textContent='Fields cleared. Use Undo to restore them.'}
+ if(id==='save')$('hint').textContent='Worksheet prepared for download.';
+ ui.confirm($(id))
+}));
+$('form').addEventListener('input',()=>{clearTimeout(savedTimer);$('keep').textContent='Save on this device'});
+window.addEventListener('hashchange',loadTab);loadTab();
+</script></main><footer>Advanced Collection Bureau, Inc.</footer><script>
+if(acbFrame){
+ const allow=['https://www.advancedcb.com','https://advancedcb.com','https://advancedcb.webflow.io'];
+ const key=location.hash.slice(1);
+ const origin=(()=>{try{return new URL(document.referrer).origin}catch{return ''}})();
+ const target=allow.includes(origin)?origin:allow[0];
+ let previous=0,request=0;
+ function measure(){
+  request=0;
+  const height=Math.ceil(Math.max(document.body.getBoundingClientRect().height,document.querySelector('main').getBoundingClientRect().bottom))+8;
+  if(height!==previous&&height>100&&height<12000){
+   previous=height;
+   window.parent.postMessage({acbWorkbench:key,height},target);
+  }
+ }
+ const schedule=()=>{if(!request)request=requestAnimationFrame(measure)};
+ if(window.ResizeObserver)new ResizeObserver(schedule).observe(document.querySelector('main'));
+ window.addEventListener('load',schedule);window.addEventListener('resize',schedule);schedule();
+}
+</script></body></html>
