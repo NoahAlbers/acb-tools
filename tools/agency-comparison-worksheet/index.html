@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Rental collection agency comparison worksheet | ACB</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.43 "Segoe UI",sans-serif;color:#172c4c;max-width:1040px;margin:auto;padding:32px}
+header,footer,.buttons{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+button{border:1px solid #b9c8db;color:#1d429d;background:white;padding:10px 16px;border-radius:8px;font:inherit;cursor:pointer}
+button:last-child{background:#2b4fc3;color:white;border-color:#2b4fc3}button:hover{background:#182f61;color:white}
+h1{font-size:clamp(26px,4vw,36px);letter-spacing:-.04em;line-height:1.15;margin:25px 0 10px}
+p{margin:8px 0 18px;color:#435b75}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th,td{border:1px solid #becddd;text-align:left;vertical-align:top;padding:10px;overflow-wrap:anywhere}
+thead th{background:#18315a;color:white;vertical-align:middle}
+th:first-child{width:36%}
+th{font-weight:600}
+tbody th{background:#f1f5fa}
+span{display:block;font-weight:400;font-size:.9em}
+textarea,input{font:inherit;padding:4px;width:100%;background:#f6f8fc;border:1px solid #ccd7e8;color:#162b4d;border-radius:4px;resize:vertical}
+textarea{min-height:74px}
+footer{margin-top:20px;padding-top:12px;border-top:1px solid #bac9d9;font-size:13px}
+a{color:#264bbc}label{font-weight:600;display:block;margin:14px 0}
+.printed{display:none;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:600px){body{padding:14px}td,th{padding:6px}table{font-size:13px}textarea,input{font-size:16px}}
+@page{size:letter;margin:.52in}
+@media print{body{font:10pt/1.29 Arial;margin:0;padding:0}button,.buttons,input,textarea,#hint{display:none}h1{font-size:21pt;margin-top:14px}
+.printed{display:block;min-height:16px}td,th{padding:7px;height:50px}tr,label,footer{break-inside:avoid}thead th{color:#142a54;background:#e4edf8}
+p{margin:7px 0 11px}footer{font-size:9pt}label .printed{border-bottom:1px solid #bbb;margin-top:4px;min-height:20px}}
+</style></head>
+<body><header><b>Advanced Collection Bureau</b><div class="buttons"><button id="clear">Clear notes</button><button onclick="window.print()">Print or save PDF</button></div></header>
+<h1>Choosing a rental collection agency</h1>
+<p>Ask both firms about the same group of accounts. Match balance size, months since move-out and the time each firm had to collect. Keep tenant names and account numbers off this sheet.</p>
+<p id="hint">Type in the fields or print a blank copy. Save a PDF before closing this tab to keep your notes.</p>
+<label>Portfolio and period for comparison<input autocomplete="off" placeholder="For example, apartment balances under $2,000 placed last January"></label>
+<table><thead><tr><th>Questions to ask</th><th><input autocomplete="off" placeholder="Agency A" aria-label="Agency A"></th><th><input autocomplete="off" placeholder="Agency B" aria-label="Agency B"></th></tr></thead>
+<tbody>
+<tr><th>Which accounts did you count?<span>Record starting dollars, account count and any exclusions.</span></th></tr>
+<tr><th>How much did you recover?<span>Ask for dollars received at 90 days and one year, using the same starting group.</span></th></tr>
+<tr><th>How much did owners receive?<span>Separate gross collections, fees, reversals and net remittances.</span></th></tr>
+<tr><th>Who handles direct payments?<span>Ask how the agency updates the balance if a tenant pays the property.</span></th></tr>
+<tr><th>How do you handle corrections?<span>Ask for a redacted example of a dispute or missing credit and the time to resolve it.</span></th></tr>
+<tr><th>What do you need from us?<span>Request a sample placement file, secure transfer method and reporting schedule.</span></th></tr>
+<tr><th>What happens when management changes?<span>Confirm who can authorize changes and where future payments go.</span></th></tr>
+</tbody></table>
+<label>Open questions and next decision<input autocomplete="off"></label>
+<footer><span>Prepared by Advanced Collection Bureau, a collection service provider.</span><a href="https://www.advancedcb.com/research/apartment-collection-timing-research-report">Why the reporting period matters</a></footer>
+<script>
+for(const r of document.querySelectorAll("tbody tr"))for(const a of ["A","B"]){
+const v=document.createElement("textarea");v.setAttribute("autocomplete","off");v.setAttribute("aria-label","Agency "+a+" • "+r.querySelector("th").firstChild.textContent);r.insertCell().append(v)}
+const fields=document.querySelectorAll("input,textarea");
+for(const e of fields){const s=document.createElement("span");s.className="printed";e.after(s)}
+onbeforeprint=()=>fields.forEach(e=>e.nextElementSibling.textContent=e.value||(e.closest("thead")?e.placeholder:""));
+document.querySelector("#clear").onclick=()=>{if(confirm("Clear all answers on this sheet?"))fields.forEach(e=>e.value="")}
+</script></body></html>

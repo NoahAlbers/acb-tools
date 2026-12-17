@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; script-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Rent Ledger Template for Landlords | Advanced Collection Bureau</title>
+<link rel="stylesheet" href="ledger.css">
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><img src="mark.webp" width="38" height="38" alt="">Advanced<br>Collection Bureau</div>
+<div class="actions"><button data-a="store" class="plain" id="memory"></button><button data-a="library" id="files"><i data-i="folder"></i>My ledgers</button></div>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><h1>Rent ledger</h1><p>Track rent, payments and credits for one lease at a time.</p></div>
+<div class="actions exports"><button data-a="excel" id="excel"><i data-i="sheet"></i>Excel</button><button data-a="pdf" id="pdf"><i data-i="paper"></i>PDF</button></div></div>
+<div id="demo" hidden class="strip">You’re viewing a fictional example.<button data-a="exitDemo" class="plain">Leave example</button></div>
+<section class="panel summary" aria-label="Lease summary">
+<div class="identity"><div class="tile"><i data-i="house"></i></div><div class="grow"><h2 id="property"></h2><p id="lease"></p></div><button data-a="settings" id="settings"></button></div>
+<div class="numbers" aria-live="polite">
+<div><span>Opening balance</span><strong id="opening"></strong></div>
+<div><span>Charges</span><strong id="charges"></strong></div>
+<div><span>Payments &amp; credits</span><strong id="received"></strong></div>
+<div class="total"><span id="status">Balance due</span><strong id="closing"></strong></div>
+</div>
+</section>
+<section class="panel book" aria-label="Ledger entries">
+<div class="toolbar">
+<div class="when"><button class="icon" aria-label="Previous month" data-a="prev"><i data-i="left"></i></button><button data-a="range" id="range"></button><button class="icon" aria-label="Next month" data-a="next"><i data-i="right"></i></button></div>
+<div class="actions"><button id="quick" data-a="quick"></button><button data-a="add" class="primary" id="add"><i data-i="plus"></i>Add entry</button></div>
+</div>
+<div id="entries"></div>
+<div id="empty" hidden></div>
+<div class="footline"><span id="details"></span><button class="plain small" data-a="showAll" id="showAll"></button></div>
+</section>
+<div class="bottom"><span id="privacy"></span><div class="actions"><button class="plain small" data-a="save"><i data-i="save"></i>Save a copy</button><button class="plain small" data-a="load"><i data-i="open"></i>Open file</button></div></div>
+<details id="instructions"><summary>How to use your ledger each month</summary>
+<div class="guide"><div><h3>Start with the right balance</h3><p>Set the first month, the rent and any amount carried over from earlier records. Use a negative opening balance for an existing credit. Leave a deposit you’re still holding out of rent payments.</p></div>
+<div><h3>Keep a running history</h3><p>Choose the next month to bring forward the previous balance. Post rent once, then add each payment on its actual date. A credit reduces the balance without counting as cash. Edit an earlier entry to update later balances.</p></div>
+<div><h3>Come back next month</h3><p>Bookmark the page and save a ledger file. Open that file to continue, or enable saving on a private device. Files contain the details you enter. Keep them somewhere secure.</p></div>
+<div><h3>Send a statement</h3><p>Choose a month or all entries, then download Excel for an editable workbook or PDF for a statement. Blank templates are in My ledgers. Spreadsheet edits stay in Excel.</p></div></div>
+</details>
+</main>
+<dialog id="popup" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<input type="file" accept=".json,application/json" id="openfile" hidden>
+<noscript>This ledger needs JavaScript to calculate balances and prepare files.</noscript>
+<script src="vendor/exceljs.min.js"></script>
+<script src="vendor/jspdf.min.js"></script>
+<script src="fonts.js"></script>
+<script src="model.js"></script>
+<script src="exports.js"></script>
+<script src="app.js"></script>
+</body></html>
